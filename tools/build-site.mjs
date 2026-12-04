@@ -9,7 +9,7 @@ const out = path.join(root, '_site');
 
 // The one page the site publishes. The other previews stay in previews/ as an archive.
 const SITE_PAGE = 'b-kinetic-v2.html';
-const SITE_TITLE = '4booser — Creative Developer';
+const SITE_TITLE = '4booser — Full-stack JavaScript developer';
 
 // Any unknown path (including the old /kinetic-ii/ and friends) lands on the portfolio.
 const NOT_FOUND = '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<title>4booser</title>\n'
